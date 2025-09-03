@@ -31,7 +31,6 @@
 // export default Layout;
 
 "use client";
-import Footer from "@/components/Footer";
 import Header from "@/components/dashboard/Header";
 import Sidebar from "@/components/Sidebar";
 import React, { useState , useEffect} from "react";
